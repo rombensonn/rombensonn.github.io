@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://vash-vyhlop.example/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://vash-vyhlop.example/services/remont-vyhlopnoy-sistemy</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://vash-vyhlop.example/services/zamena-gofry-glushitelya</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://vash-vyhlop.example/services/katalizator</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://vash-vyhlop.example/services/glushitel-i-rezonator</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://vash-vyhlop.example/services/argonnaya-svarka</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://vash-vyhlop.example/services/chip-tyuning-euro-2</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vash-vyhlop.example/services/diagnostika-avto</loc><changefreq>monthly</changefreq><priority>0.85</priority></url>
+  <url><loc>https://vash-vyhlop.example/services/zamena-masla-i-zhidkostey</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vash-vyhlop.example/services/zapravka-konditsionerov</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vash-vyhlop.example/services/shinomontazh</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vash-vyhlop.example/prices</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vash-vyhlop.example/works</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://vash-vyhlop.example/reviews</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://vash-vyhlop.example/contacts</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://vash-vyhlop.example/privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>

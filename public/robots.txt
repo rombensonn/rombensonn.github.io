@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vash-vyhlop.example/sitemap.xml
